@@ -1,26 +1,19 @@
-//write a c program to check whether a number is perfect or not
+//*W.C.P Print fibonacci numbers upto n.
+
 #include <stdio.h>
-
-int main() {
-    int n, i = 1, sum = 0;
-
-    printf("Enter a number: ");
+int main()
+{
+    int n, i=1, a=0, b=1, s;
+    printf("Enter the n terms: ");
     scanf("%d", &n);
-
-    while (i < n) {
-        if (n % i == 0) {
-            sum = sum + i;
-        }
+    while(i<=n)
+    {
+        printf("%d ", a);
+        s=a+b;
+        a=b;
+        b=s;
         i++;
-    }
-
-    if (sum == n) {
-        printf("%d is a Perfect Number", n);
-    }
-    else {
-        printf("%d is Not a Perfect Number", n);
     }
 
     return 0;
 }
-
