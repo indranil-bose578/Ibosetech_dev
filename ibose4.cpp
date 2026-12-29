@@ -1,4 +1,4 @@
-
+//* W.C.P. to find the multiplication (product) of all the digits of a given integer number.
 #include<stdio.h>
 
 int main()
