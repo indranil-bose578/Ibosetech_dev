@@ -1,4 +1,4 @@
-//write a c program to check whether a number is perfect or not#include <stdio.h>
+//write a c program to check whether a number is perfect or not
 #include <stdio.h>
 
 int main() {
